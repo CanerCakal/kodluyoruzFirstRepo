@@ -73,3 +73,24 @@ Commitlerin arasındaki farkları gösterir. Nelerin değiştiğini burada göre
 # Örnek Görseller
 ![alt text](<Ekran Resmi 2026-01-18 22.14.11.png>)
 *Burada genel dosyalar görünüyor. "M" Modified yani takip edildiğini bildirir. "U" ise Untracked yani takip edilmediğini gösterir.*
+
+![alt text](<Ekran Resmi 2026-01-18 22.19.42.png>)
+*Bu görselde README dosyasının ilk başta snapshot'ını almıştım. Üzerinde yaptığım değişiklikleri net olarak burda gösteriyor.*
+
+![alt text](<Ekran Resmi 2026-01-18 22.19.51.png>)
+*Burada da aynı şekilde index.hmtl dosyasına ilk başta bir şeyler yazıp sonrasında snapshot almıştım. Daha sonra üstüne ekleme yaptığımda yine net bir şekilde görülüyor.*
+
+# Genel Değerlendirme 
+Sonuç olarak başlangıç için buradaki şeyler bir proje yaparken kayıt altına almayı ve sonrasında GitHub'a yönlendirmek için yeterlidir. Tabii ki daha bir çok kaynak mevcut
+
+---
+### Sosyal Medya Linklerim
+--> [GitHub](https://github.com/CanerCakal)
+
+--> [LinkedIn](https://www.linkedin.com/in/caner-çakal-674578351/)
+
+# Kaynakça
+- https://academy.patika.dev/courses/git/git-bash-ile-git-temel-komutlari
+
+- https://education.github.com/git-cheat-sheet-education.pdf
+- https://github.com/Kodluyoruz/taskforce/blob/main/git/odev1/ornekreadme.md?plain=1
